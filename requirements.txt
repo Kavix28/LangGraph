@@ -1,0 +1,7 @@
+pandas
+matplotlib
+langchain 
+langgraph 
+numpy 
+dotenv
+langchain_openai
